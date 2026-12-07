@@ -1,6 +1,6 @@
 cask "git-client" do
-  version "4.3.0"
-  sha256 ""
+  version "4.4.0"
+  sha256 "ef4aefb8f63ed6d940a6b500c7d8f3061a3d7b3460600696b614bf2fceb8ae22"
 
   url "https://github.com/artti-jaakkola/git-client-releases/releases/download/v#{version}/Git.Client_#{version}_universal.dmg"
   name "Git Client"
